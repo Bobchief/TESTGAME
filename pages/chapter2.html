@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第二章 · 实验室疑云</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/mail.css">
+    <link rel="stylesheet" href="../css/search.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>🌱 青苗英材培育计划</h1>
+            <p class="subtitle">第二章 · 实验室的秘密</p>
+            <div class="nav-links">
+                <a href="../index.html">📋 总览</a>
+                <a href="chapter1.html">📖 第一章</a>
+                <a href="chapter2.html" style="background:#2a4a5a;">📖 第二章</a>
+                <a href="chapter3.html">📖 第三章</a>
+            </div>
+        </header>
+
+        <main>
+            <div class="dashboard" style="grid-template-columns:1fr 1fr;">
+                <div class="panel">
+                    <h2>🧪 实验室调查记录</h2>
+                    <div style="background:#0a121e; padding:20px; border-radius:10px; line-height:2;">
+                        <p>🔬 化学实验室门锁被破坏，内部一片狼藉。</p>
+                        <p>📋 实验台上找到一本 <strong style="color:#ffcc66; cursor:pointer;" class="search-trigger" data-keyword="日记本">实验笔记</strong>，上面写着：</p>
+                        <blockquote style="border-left:3px solid #7ec8e3; padding-left:16px; color:#aabbcc;">
+                            "第37次实验成功。溶液能加速植物生长300%。但副作用是...<br>
+                            他们想用这东西控制 <strong style="color:#ffcc66; cursor:pointer;" class="search-trigger" data-keyword="生物竞赛">生物竞赛</strong> 的获奖者。<br>
+                            我必须阻止。证据在 <strong style="color:#ffcc66; cursor:pointer;" class="search-trigger" data-keyword="地下室">地下室</strong> 和 <strong style="color:#ffcc66; cursor:pointer;" class="search-trigger" data-keyword="U盘">U盘</strong> 里。"
+                        </blockquote>
+                        <p style="color:#5a7a8a; margin-top:10px;">💡 点击关键词继续调查</p>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <h2>👤 嫌疑人 · 周明</h2>
+                    <div style="background:#0a121e; padding:20px; border-radius:10px; line-height:2;">
+                        <p>周明，林又的同桌兼好友。</p>
+                        <p>在 <strong style="color:#ffcc66; cursor:pointer;" class="search-trigger" data-keyword="周明">周明</strong> 的抽屉里发现了一张纸条：</p>
+                        <blockquote style="border-left:3px solid #dd5555; padding-left:16px; color:#dd8888;">
+                            "林又，别再查了。他们连 <strong style="color:#ffcc66; cursor:pointer;" class="search-trigger" data-keyword="教导主任">教导主任</strong> 都收买了。<br>
+                            我下周就要转学，保重。"
+                        </blockquote>
+                        <p>但周明在3月11日就突然转学了，全家搬走。</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer id="gameLog">
+            📌 第二章：实验室里发现了实验笔记...
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('gameLog').innerHTML = '📌 [第二章] 实验室调查取得突破。发现实验笔记和周明的纸条。';
+
+            // 为所有搜索触发器绑定事件
+            document.querySelectorAll('.search-trigger').forEach(el => {
+                el.addEventListener('click', function() {
+                    const keyword = this.dataset.keyword;
+                    if (keyword) {
+                        window.location.href = `../index.html?search=${encodeURIComponent(keyword)}`;
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

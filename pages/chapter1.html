@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第一章 · 初始邮件</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/mail.css">
+    <link rel="stylesheet" href="../css/search.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>🌱 青苗英材培育计划</h1>
+            <p class="subtitle">第一章 · 来自林昭的求救</p>
+            <div class="nav-links">
+                <a href="../index.html">📋 总览</a>
+                <a href="chapter1.html" style="background:#2a4a5a;">📖 第一章</a>
+                <a href="chapter2.html">📖 第二章</a>
+                <a href="chapter3.html">📖 第三章</a>
+            </div>
+        </header>
+
+        <main>
+            <div class="dashboard" style="grid-template-columns:1fr;">
+                <div class="panel">
+                    <h2>📨 关键邮件 · 林昭的求助</h2>
+                    <div style="background:#0a121e; padding:20px; border-radius:10px; line-height:2;">
+                        <p style="color:#7ec8e3;">发件人：林昭</p>
+                        <p style="color:#5a7a8a;">时间：2024-03-12 23:14</p>
+                        <hr style="border-color:#1a2a3a; margin:12px 0;">
+                        <p>林哥，我知道你一定能看到这封邮件。</p>
+                        <p>我哥哥 <strong style="color:#ffcc66; cursor:pointer;" class="search-trigger" data-keyword="林又">林又</strong> 在青苗中学高三（2）班，他最近总是神神秘秘的，说在 <strong style="color:#ffcc66; cursor:pointer;" class="search-trigger" data-keyword="实验室">化学实验室</strong> 发现了什么。</p>
+                        <p>上周五他给我发了一条消息：「<strong style="color:#ffcc66; cursor:pointer;" class="search-trigger" data-keyword="监控">监控</strong> 拍到不该拍的东西，今晚去 <strong style="color:#ffcc66; cursor:pointer;" class="search-trigger" data-keyword="旧教学楼">旧教学楼</strong> 三楼。」</p>
+                        <p style="color:#dd5555; font-weight:bold;">然后他就…自杀了。</p>
+                        <p>我不信这是自杀！帮我查查，求你了。</p>
+                        <hr style="border-color:#1a2a3a; margin:12px 0;">
+                        <p style="color:#5a7a8a; font-size:0.9rem;">💡 点击高亮关键词跳转搜索</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer id="gameLog">
+            📌 第一章：读取林昭的求助邮件...
+        </footer>
+    </div>
+
+    <script src="../assets/data/gameData.js"></script>
+    <script src="../js/searchSystem.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const log = document.getElementById('gameLog');
+            log.innerHTML = '📌 [第一章] 林昭的求助信已收到。点击高亮关键词开始调查。';
+
+            // 为所有搜索触发器绑定事件
+            document.querySelectorAll('.search-trigger').forEach(el => {
+                el.addEventListener('click', function() {
+                    const keyword = this.dataset.keyword;
+                    if (keyword) {
+                        // 跳转到主页面并传递关键词
+                        window.location.href = `../index.html?search=${encodeURIComponent(keyword)}`;
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

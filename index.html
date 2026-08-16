@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>青苗英材培育计划</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mail.css">
+    <link rel="stylesheet" href="css/search.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>🌱 青苗英材培育计划</h1>
+            <p class="subtitle">—— 解密 · 林昭之死 ——</p>
+            <div class="nav-links">
+                <a href="index.html">📋 总览</a>
+                <a href="pages/chapter1.html">📖 第一章</a>
+                <a href="pages/chapter2.html">📖 第二章</a>
+                <a href="pages/chapter3.html">📖 第三章</a>
+            </div>
+        </header>
+
+        <main>
+            <div class="dashboard">
+                <div class="panel" id="mailPanel">
+                    <h2>📨 邮件系统</h2>
+                    <div id="mailList"></div>
+                    <div id="mailDetail"></div>
+                </div>
+
+                <div class="panel" id="searchPanel">
+                    <h2>🔍 关键词搜索</h2>
+                    <div class="search-bar">
+                        <input type="text" id="searchInput" placeholder="输入关键词...">
+                        <button id="searchBtn">搜索</button>
+                    </div>
+                    <div id="searchResult"></div>
+                </div>
+
+                <div class="panel" id="inventoryPanel">
+                    <h2>🎒 证据背包</h2>
+                    <div id="inventoryList"></div>
+                </div>
+            </div>
+        </main>
+
+        <footer id="gameLog">
+            📌 系统启动：欢迎来到青苗中学...
+        </footer>
+    </div>
+
+    <script src="assets/data/gameData.js"></script>
+    <script src="js/mailSystem.js"></script>
+    <script src="js/searchSystem.js"></script>
+    <script src="js/inventorySystem.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>

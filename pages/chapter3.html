@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第三章 · 监控与真相</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/mail.css">
+    <link rel="stylesheet" href="../css/search.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>🌱 青苗英材培育计划</h1>
+            <p class="subtitle">第三章 · 最后的证据</p>
+            <div class="nav-links">
+                <a href="../index.html">📋 总览</a>
+                <a href="chapter1.html">📖 第一章</a>
+                <a href="chapter2.html">📖 第二章</a>
+                <a href="chapter3.html" style="background:#2a4a5a;">📖 第三章</a>
+            </div>
+        </header>
+
+        <main>
+            <div class="dashboard" style="grid-template-columns:1fr;">
+                <div class="panel">
+                    <h2>📹 监控录像 · 真相大白</h2>
+                    <div style="background:#0a121e; padding:20px; border-radius:10px; line-height:2;">
+                        <p>从 <strong style="color:#ffcc66; cursor:pointer;" class="search-trigger" data-keyword="监控服务器">监控服务器</strong> 恢复的完整录像显示：</p>
+                        <div style="background:#050a12; padding:16px; border-radius:8px; border:1px solid #1a2a3a; margin:12px 0;">
+                            <p>🕒 21:30 — 林又进入 <strong style="color:#ffcc66; cursor:pointer;" class="search-trigger" data-keyword="办公室">教导主任办公室</strong></p>
+                            <p>🕒 21:47 — 林又与教导主任发生激烈争吵</p>
+                            <p>🕒 21:55 — 林又离开，手中拿着 <strong style="color:#ffcc66; cursor:pointer;" class="search-trigger" data-keyword="U盘">U盘</strong></p>
+                            <p>🕒 22:10 — 林又出现在 <strong style="color:#ffcc66; cursor:pointer;" class="search-trigger" data-keyword="天台">天台</strong></p>
+                            <p>🕒 22:15 — 教导主任尾随其后</p>
+                            <p style="color:#dd5555; font-weight:bold; margin-top:12px;">🕒 22:18 — 林又坠楼，教导主任匆忙离开</p>
+                        </div>
+                        <p>🔍 关键证据：<strong style="color:#ffcc66; cursor:pointer;" class="search-trigger" data-keyword="指纹">天台栏杆上的指纹</strong> 属于教导主任。</p>
+                        <p style="color:#66cc88; font-size:1.1rem; margin-top:12px;">✅ 真相：林又发现了教导主任与校外企业的非法实验交易，欲揭发时被灭口。</p>
+                        <hr style="border-color:#1a2a3a; margin:16px 0;">
+                        <p style="color:#5a7a8a; text-align:center;">🔚 游戏结束 · 感谢参与「青苗英材培育计划」</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer id="gameLog">
+            📌 第三章：监控录像揭示了真相...
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('gameLog').innerHTML = '📌 [第三章] 所有证据串联完毕。林昭的牺牲终于真相大白。';
+
+            // 为所有搜索触发器绑定事件
+            document.querySelectorAll('.search-trigger').forEach(el => {
+                el.addEventListener('click', function() {
+                    const keyword = this.dataset.keyword;
+                    if (keyword) {
+                        window.location.href = `../index.html?search=${encodeURIComponent(keyword)}`;
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
